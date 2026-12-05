@@ -132,6 +132,10 @@
       {
         "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
         "format": "classical"
+      },
+      {
+        "url": "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt",
+        "format": "classical"
       }
     ],
     "min_rules": 20
@@ -140,6 +144,14 @@
     "sources": [
       {
         "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Telegram.list",
+        "format": "classical"
+      },
+      {
+        "url": "https://ruleset.skk.moe/Clash/non_ip/telegram.txt",
+        "format": "classical"
+      },
+      {
+        "url": "https://ruleset.skk.moe/Clash/ip/telegram.txt",
         "format": "classical"
       }
     ],
