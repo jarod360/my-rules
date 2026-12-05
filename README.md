@@ -16,8 +16,8 @@
 | Game | ACL4SSR 多游戏平台规则合并 | [Game.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Game.yaml) |
 | Google | ACL4SSR | [Google.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Google.yaml) |
 | AppleID | 本地维护的 Apple ID 认证域名 | [AppleID.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/AppleID.yaml) |
-| Apple | ACL4SSR | [Apple.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Apple.yaml) |
-| Telegram | ACL4SSR | [Telegram.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Telegram.yaml) |
+| Apple | ACL4SSR + SukkaW | [Apple.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Apple.yaml) |
+| Telegram | ACL4SSR + SukkaW | [Telegram.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Telegram.yaml) |
 | SpeedtestIntl | SukkaW Ruleset | [SpeedtestIntl.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/SpeedtestIntl.yaml) |
 | Direct | ACL4SSR 中国域名 + 常用直连站点 | [Direct.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Direct.yaml) |
 | Proxy | ACL4SSR GFWList + Lite + Media | [Proxy.yaml](https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Proxy.yaml) |
@@ -45,4 +45,4 @@
 
 ## 许可
 
-上游规则按各自项目许可使用并保留归属信息：ACL4SSR（CC BY-SA 4.0）、SukkaW/Surge（AGPL-3.0）、MetaCubeX（GPL-3.0）、VPSDance（MIT）。详情以各上游仓库当前许可文件为准。
+上游规则按各自项目许可使用并保留归属信息：ACL4SSR（CC BY-SA 4.0）、SukkaW/Surge（AGPL-3.0，文本见 [LICENSES/SukkaW-AGPL-3.0.txt](LICENSES/SukkaW-AGPL-3.0.txt)）、MetaCubeX（GPL-3.0）、VPSDance（MIT）。详情以各上游仓库当前许可文件为准。
