@@ -1,0 +1,36 @@
+# 合并到现有配置；策略组名称需与现有 proxy-groups 一致。
+rule-provider-default: &rule {type: http, behavior: classical, format: yaml, interval: 86400}
+rule-providers:
+  LAN: {<<: *rule, path: ./rules/LAN.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/LAN.yaml'}
+  ESET_China: {<<: *rule, path: ./rules/ESET_China.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/ESET_China.yaml'}
+  AI: {<<: *rule, path: ./rules/AI.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/AI.yaml'}
+  MuseAI: {<<: *rule, path: ./rules/MuseAI.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/MuseAI.yaml'}
+  YouTube: {<<: *rule, path: ./rules/YouTube.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/YouTube.yaml'}
+  TikTok: {<<: *rule, path: ./rules/TikTok.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/TikTok.yaml'}
+  Netflix: {<<: *rule, path: ./rules/Netflix.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Netflix.yaml'}
+  Game: {<<: *rule, path: ./rules/Game.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Game.yaml'}
+  Google: {<<: *rule, path: ./rules/Google.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Google.yaml'}
+  AppleID: {<<: *rule, path: ./rules/AppleID.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/AppleID.yaml'}
+  Apple: {<<: *rule, path: ./rules/Apple.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Apple.yaml'}
+  Telegram: {<<: *rule, path: ./rules/Telegram.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Telegram.yaml'}
+  SpeedtestIntl: {<<: *rule, path: ./rules/SpeedtestIntl.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/SpeedtestIntl.yaml'}
+  Direct: {<<: *rule, path: ./rules/Direct.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Direct.yaml'}
+  Proxy: {<<: *rule, path: ./rules/Proxy.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Proxy.yaml'}
+rules:
+  - RULE-SET,LAN,DIRECT
+  - RULE-SET,ESET_China,DIRECT
+  - RULE-SET,AppleID,DIRECT
+  - RULE-SET,MuseAI,AI
+  - RULE-SET,AI,AI
+  - RULE-SET,YouTube,YouTube
+  - RULE-SET,TikTok,TikTok
+  - RULE-SET,Netflix,Netflix
+  - RULE-SET,SpeedtestIntl,Speedtest国际
+  - RULE-SET,Telegram,Telegram
+  - RULE-SET,Apple,Apple
+  - RULE-SET,Game,游戏选择
+  - RULE-SET,Google,Google
+  - RULE-SET,Direct,DIRECT
+  - RULE-SET,Proxy,兜底策略
+  - GEOIP,CN,DIRECT
+  - MATCH,兜底策略
