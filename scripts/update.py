@@ -20,6 +20,9 @@ def parse(body, fmt):
                 raise ValueError(f"Invalid domain: {line}")
             line = "DOMAIN-SUFFIX," + line.removeprefix("+.")
         parts = line.split(",")
+        # URL-REGEX is a Surge rule type, not a Mihomo classical rule; omit it explicitly.
+        if parts[0] == "URL-REGEX":
+            continue
         if len(parts) not in (2, 3) or parts[0] not in ALLOWED or not parts[1] or (len(parts) == 3 and parts[2] != "no-resolve"):
             raise ValueError(f"Invalid classical rule: {line}")
         if parts[0] in ("IP-CIDR", "IP-CIDR6"):
