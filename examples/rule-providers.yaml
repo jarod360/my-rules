@@ -16,6 +16,7 @@ rule-providers:
   SpeedtestIntl: {<<: *rule, path: ./rules/SpeedtestIntl.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/SpeedtestIntl.yaml'}
   Direct: {<<: *rule, path: ./rules/Direct.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Direct.yaml'}
   Proxy: {<<: *rule, path: ./rules/Proxy.yaml, url: 'https://raw.githubusercontent.com/jarod360/my-rules/main/rules/Proxy.yaml'}
+
 rules:
   - RULE-SET,LAN,DIRECT
   - RULE-SET,ESET_China,DIRECT
@@ -31,6 +32,6 @@ rules:
   - RULE-SET,Game,游戏选择
   - RULE-SET,Google,Google
   - RULE-SET,Direct,DIRECT
-  - RULE-SET,Proxy,兜底策略
+  - RULE-SET,Proxy,兜底后备策略
   - GEOIP,CN,DIRECT
-  - MATCH,兜底策略
+  - MATCH,兜底后备策略
