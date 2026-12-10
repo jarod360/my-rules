@@ -233,6 +233,8 @@ payload:
   - "DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com"
   - "DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net"
   - "DOMAIN-SUFFIX,qoder.com"
+  - "DOMAIN-SUFFIX,qwen.ai"
+  - "DOMAIN-SUFFIX,qwenlm.ai"
   - "DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com"
   - "DOMAIN-SUFFIX,searchgpt.com"
   - "DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net"
