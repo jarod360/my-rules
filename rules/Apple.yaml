@@ -2,7 +2,6 @@
 # Source: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list
 # Source: https://ruleset.skk.moe/Clash/non_ip/apple_services.txt
 payload:
-  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN,apple.comscoreresearch.com"
   - "DOMAIN-SUFFIX,aaplimg.com"
   - "DOMAIN-SUFFIX,akadns.net"
